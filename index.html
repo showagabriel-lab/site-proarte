@@ -49,7 +49,10 @@ img{max-width:100%;display:block}
 /* Header */
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linha)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
-.logo img{height:50px;width:auto}
+.logo{flex-shrink:0}
+.logo img{height:50px;width:auto;max-width:none}
+nav ul li a{white-space:nowrap}
+@media(max-width:1180px) and (min-width:821px){header .btn{display:none} nav ul{gap:16px;font-size:13px}}
 nav ul{display:flex;gap:24px;list-style:none;font-weight:600;font-size:14px}
 nav a{position:relative;padding:6px 0;color:var(--azul)}
 nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--laranja);transition:.25s}
